@@ -140,7 +140,7 @@ def _leer_ultimo_dato(username, api_key, feed_key):
     return None
 
 
-@st.cache_data(ttl=8, show_spinner=False)
+@st.cache_data(ttl=3, show_spinner=False)
 def obtener_datos_adafruit(username, api_key):
     resultado = {
         "parada": None,
@@ -191,7 +191,7 @@ def calcular_colores_ruta(parada_texto):
     return gris_nodo, gris_linea, gris_nodo, gris_texto, gris_texto
 
 
-@st.fragment(run_every=10)
+@st.fragment(run_every=4)
 def panel_en_vivo():
     # Leer credenciales desde Secrets de Streamlit
     if "AIO_USERNAME" not in st.secrets or "AIO_KEY" not in st.secrets:
