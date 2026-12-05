@@ -305,7 +305,7 @@ CSS_ESTILOS = """
 def render_header():
     render_html("""
     <div class="uabc-header">
-        <h1>🚌 Parada inteligente UABC</h1>
+        <h1> Parada inteligente UABC</h1>
         <p>Monitoreo en tiempo real • Ruta Punto A — Punto B</p>
     </div>
     """)
@@ -400,7 +400,7 @@ def render_estado_visual(parada, hora, img_b64):
             )
             render_html(f"""
             <div class="transit-banner">
-                <div class="bus-icon">🚌💨</div>
+                <div class="bus-icon"></div>
                 <div class="banner-title">{titulo_transito}</div>
                 <div class="banner-sub">Última detección registrada a las {hora_txt}</div>
             </div>
