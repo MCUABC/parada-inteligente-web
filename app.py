@@ -8,7 +8,7 @@ import streamlit as st
 # ==========================================================
 st.set_page_config(
     page_title="Parada inteligente UABC",
-    page_icon="🚌",
+    page_icon="",
     layout="centered",
 )
 
